@@ -130,16 +130,16 @@
   "MDW-DEN_2026-12-09_2026-12-13": {
     "orig": "MDW",
     "dest": "DEN",
-    "price_total_2_adults": 640,
-    "price_per_person": 320,
+    "price_total_2_adults": 678,
+    "price_per_person": 339,
     "airline": "Frontier",
     "stops": 1
   },
   "ORD-PDX_2026-12-09_2026-12-13": {
     "orig": "ORD",
     "dest": "PDX",
-    "price_total_2_adults": 926,
-    "price_per_person": 463,
+    "price_total_2_adults": 925,
+    "price_per_person": 462,
     "airline": "American",
     "stops": 0
   },
@@ -396,7 +396,7 @@
     "dest": "HDN",
     "price_total_2_adults": 1037,
     "price_per_person": 518,
-    "airline": "United",
+    "airline": "Southwest",
     "stops": 1
   },
   "MDW-HDN_2026-12-16_2026-12-20": {

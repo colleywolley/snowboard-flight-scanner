@@ -34,8 +34,8 @@
   "ORD-PDX_2026-12-02_2026-12-06": {
     "orig": "ORD",
     "dest": "PDX",
-    "price_total_2_adults": 925,
-    "price_per_person": 462,
+    "price_total_2_adults": 926,
+    "price_per_person": 463,
     "airline": "United",
     "stops": 0
   },
@@ -58,8 +58,8 @@
   "ORD-DEN_2026-12-03_2026-12-07": {
     "orig": "ORD",
     "dest": "DEN",
-    "price_total_2_adults": 768,
-    "price_per_person": 384,
+    "price_total_2_adults": 776,
+    "price_per_person": 388,
     "airline": "Frontier",
     "stops": 0
   },
@@ -74,8 +74,8 @@
   "ORD-ASE_2026-12-03_2026-12-07": {
     "orig": "ORD",
     "dest": "ASE",
-    "price_total_2_adults": 1354,
-    "price_per_person": 677,
+    "price_total_2_adults": 1370,
+    "price_per_person": 685,
     "airline": "United",
     "stops": 0
   },
@@ -98,7 +98,7 @@
   "MKE-DEN_2026-12-03_2026-12-07": {
     "orig": "MKE",
     "dest": "DEN",
-    "price_total_2_adults": 1447,
+    "price_total_2_adults": 1448,
     "price_per_person": 724,
     "airline": "Southwest",
     "stops": 0
@@ -138,8 +138,8 @@
   "ORD-PDX_2026-12-09_2026-12-13": {
     "orig": "ORD",
     "dest": "PDX",
-    "price_total_2_adults": 925,
-    "price_per_person": 462,
+    "price_total_2_adults": 926,
+    "price_per_person": 463,
     "airline": "American",
     "stops": 0
   },
@@ -186,8 +186,8 @@
   "ORD-HDN_2026-12-10_2026-12-14": {
     "orig": "ORD",
     "dest": "HDN",
-    "price_total_2_adults": 997,
-    "price_per_person": 498,
+    "price_total_2_adults": 1097,
+    "price_per_person": 548,
     "airline": "United",
     "stops": 1
   },
@@ -218,8 +218,8 @@
   "ORD-ASE_2026-12-10_2026-12-14": {
     "orig": "ORD",
     "dest": "ASE",
-    "price_total_2_adults": 1238,
-    "price_per_person": 619,
+    "price_total_2_adults": 1338,
+    "price_per_person": 669,
     "airline": "United",
     "stops": 0
   },
@@ -282,8 +282,8 @@
   "ORD-DEN_2026-12-17_2026-12-21": {
     "orig": "ORD",
     "dest": "DEN",
-    "price_total_2_adults": 396,
-    "price_per_person": 198,
+    "price_total_2_adults": 412,
+    "price_per_person": 206,
     "airline": "Frontier",
     "stops": 0
   },
@@ -298,17 +298,17 @@
   "ORD-HDN_2026-12-17_2026-12-21": {
     "orig": "ORD",
     "dest": "HDN",
-    "price_total_2_adults": 808,
-    "price_per_person": 404,
+    "price_total_2_adults": 858,
+    "price_per_person": 429,
     "airline": "American",
     "stops": 0
   },
   "MKE-DEN_2026-12-17_2026-12-21": {
     "orig": "MKE",
     "dest": "DEN",
-    "price_total_2_adults": 916,
-    "price_per_person": 458,
-    "airline": "United",
+    "price_total_2_adults": 919,
+    "price_per_person": 460,
+    "airline": "Southwest",
     "stops": 0
   },
   "ORD-PDX_2026-12-17_2026-12-21": {
@@ -322,16 +322,16 @@
   "MDW-PDX_2026-12-17_2026-12-21": {
     "orig": "MDW",
     "dest": "PDX",
-    "price_total_2_adults": 1023,
-    "price_per_person": 512,
+    "price_total_2_adults": 1154,
+    "price_per_person": 577,
     "airline": "Southwest",
     "stops": 0
   },
   "ORD-ASE_2026-12-17_2026-12-21": {
     "orig": "ORD",
     "dest": "ASE",
-    "price_total_2_adults": 1078,
-    "price_per_person": 539,
+    "price_total_2_adults": 1138,
+    "price_per_person": 569,
     "airline": "United",
     "stops": 0
   },
@@ -402,9 +402,9 @@
   "MDW-HDN_2026-12-16_2026-12-20": {
     "orig": "MDW",
     "dest": "HDN",
-    "price_total_2_adults": 897,
-    "price_per_person": 448,
+    "price_total_2_adults": 908,
+    "price_per_person": 454,
     "airline": "Southwest",
-    "stops": 1
+    "stops": 2
   }
 }
